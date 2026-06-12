@@ -1,66 +1,205 @@
-import Image from "next/image";
-import styles from "./page.module.css";
+"use client";
+
+import SmoothScroll from "../components/SmoothScroll";
+import Hero from "../components/Hero";
+import Trust from "../components/Trust";
+import Story from "../components/Story";
+import Services from "../components/Services";
+import Results from "../components/Results";
+import CaseStudies from "../components/CaseStudies";
+import AILab from "../components/AILab";
+import WhyUs from "../components/WhyUs";
+import Awards from "../components/Awards";
+import Leadership from "../components/Leadership";
+import Testimonials from "../components/Testimonials";
+import Insights from "../components/Insights";
+import FAQ from "../components/FAQ";
+import Contact from "../components/Contact";
+import { ArrowRight } from "lucide-react";
 
 export default function Home() {
   return (
-    <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.js file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+    <SmoothScroll>
+      <div className="home-layout">
+        
+        {/* Floating Navigation Header */}
+        <header className="navbar glass-card">
+          <div className="nav-container">
+            <div className="nav-logo-wrapper">
+              <div className="nav-logo">
+                <img src="/logo.webp" alt="Fabulous Media Logo" />
+              </div>
+            </div>
+            
+            <nav className="nav-links">
+              <a href="#services" onClick={(e) => { e.preventDefault(); document.getElementById("services")?.scrollIntoView({ behavior: "smooth" }); }}>Services</a>
+              <a href="#case-studies" onClick={(e) => { e.preventDefault(); document.getElementById("case-studies")?.scrollIntoView({ behavior: "smooth" }); }}>Case Studies</a>
+              <a href="#story" onClick={(e) => { e.preventDefault(); document.getElementById("story")?.scrollIntoView({ behavior: "smooth" }); }}>Story</a>
+              <a href="#leadership" onClick={(e) => { e.preventDefault(); document.getElementById("leadership")?.scrollIntoView({ behavior: "smooth" }); }}>Leadership</a>
+              <a href="#insights" onClick={(e) => { e.preventDefault(); document.getElementById("insights")?.scrollIntoView({ behavior: "smooth" }); }}>Insights</a>
+              <a href="#faq" onClick={(e) => { e.preventDefault(); document.getElementById("faq")?.scrollIntoView({ behavior: "smooth" }); }}>FAQ</a>
+            </nav>
+
+            <div className="nav-cta-wrapper">
+              <button 
+                className="btn-primary nav-cta" 
+                onClick={() => document.getElementById("contact-section")?.scrollIntoView({ behavior: "smooth" })}
+              >
+                Get Growth Audit <ArrowRight className="ml-2 h-4 w-4 inline" />
+              </button>
+            </div>
+          </div>
+        </header>
+
+        {/* Section wrappers mapping IDs for navigation anchor links */}
+        <main>
+          <div id="hero">
+            <Hero />
+          </div>
+          
+          <div id="trust">
+            <Trust />
+          </div>
+
+          <div id="story">
+            <Story />
+          </div>
+
+          <div id="services">
+            <Services />
+          </div>
+
+          <div id="results">
+            <Results />
+          </div>
+
+          <div id="case-studies-section">
+            <CaseStudies />
+          </div>
+
+          <div id="ai-lab">
+            <AILab />
+          </div>
+
+          <div id="why-us">
+            <WhyUs />
+          </div>
+
+          <div id="awards">
+            <Awards />
+          </div>
+
+          <div id="leadership">
+            <Leadership />
+          </div>
+
+          <div id="testimonials">
+            <Testimonials />
+          </div>
+
+          <div id="insights">
+            <Insights />
+          </div>
+
+          <div id="faq">
+            <FAQ />
+          </div>
+
+          <div id="contact-section">
+            <Contact />
+          </div>
+        </main>
+
+      </div>
+
+      <style jsx global>{`
+        .navbar {
+          position: fixed;
+          top: 20px;
+          left: 50%;
+          transform: translateX(-50%);
+          width: 90%;
+          max-width: 1200px;
+          height: 70px;
+          z-index: 1000;
+          display: flex;
+          align-items: center;
+          padding: 0 30px;
+          border-radius: 100px;
+          background: rgba(5, 5, 5, 0.7);
+          backdrop-filter: blur(15px);
+          -webkit-backdrop-filter: blur(15px);
+          border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .nav-container {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          width: 100%;
+        }
+
+        .nav-logo-wrapper {
+          flex: 1;
+          display: flex;
+          justify-content: flex-start;
+          align-items: center;
+        }
+
+        .nav-cta-wrapper {
+          flex: 1;
+          display: flex;
+          justify-content: flex-end;
+          align-items: center;
+        }
+
+        .nav-logo {
+          height: 36px;
+          display: flex;
+          align-items: center;
+          border-right: 1px solid rgba(255, 255, 255, 0.15);
+          margin-right: 16px;
+          padding-right: 16px;
+        }
+
+        .nav-logo img {
+          height: 100%;
+          width: auto;
+          object-fit: contain;
+        }
+
+        .nav-links {
+          display: flex;
+          gap: 30px;
+        }
+
+        .nav-links a {
+          font-size: 0.95rem;
+          font-weight: 500;
+          color: var(--metallic-silver);
+          transition: var(--transition-fast);
+        }
+
+        .nav-links a:hover {
+          color: var(--primary-red);
+        }
+
+        .nav-cta {
+          padding: 10px 20px;
+          font-size: 0.85rem;
+          border-radius: 50px;
+        }
+
+        @media (max-width: 900px) {
+          .nav-links {
+            display: none;
+          }
+          .navbar {
+            padding: 0 20px;
+            height: 60px;
+          }
+        }
+      `}</style>
+    </SmoothScroll>
   );
 }
