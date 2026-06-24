@@ -44,7 +44,7 @@ export default function WhyUs() {
       <div className="container">
         <div className="why-us-header">
           <span className="why-tag">ADVANTAGES</span>
-          <h2 className="section-title">Why Brands Choose Fabulous</h2>
+          <h2 className="section-title">Why Brands Choose Nexora</h2>
         </div>
 
         <div className="why-grid">

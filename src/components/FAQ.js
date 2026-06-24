@@ -6,8 +6,8 @@ import { Plus, Minus } from "lucide-react";
 
 const faqs = [
   {
-    question: "Why is Fabulous Media different?",
-    answer: "Unlike traditional agencies that report vanity metrics (such as impressions and clicks), Fabulous Media is a digital growth intelligence company. We align directly with your bottom-line revenue goals, integrating AI execution with conversion copywriting to scale your sales pipeline."
+    question: "Why is Nexora Digital different?",
+    answer: "Unlike traditional agencies that report vanity metrics (such as impressions and clicks), Nexora Digital is a digital growth intelligence company. We align directly with your bottom-line revenue goals, integrating AI execution with conversion copywriting to scale your sales pipeline."
   },
   {
     question: "How do you measure ROI?",

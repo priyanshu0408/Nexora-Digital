@@ -11,52 +11,52 @@ if (typeof window !== "undefined") {
 
 const projects = [
   {
-    title: "Casio India",
+    title: "Chronex Watches",
     tag: "CONSUMER ELECTRONICS",
     metric: "4.2x ROAS",
     subMetric: "Ad Spend Efficiency",
-    image: "/images/portfolio/CASIO.jpg",
-    description: "Scaled e-commerce sales and programmatic ad strategies for Casio's retail network and iconic watch lines."
+    image: "/images/portfolio/CHRONEX.png",
+    description: "Scaled e-commerce sales and programmatic ad strategies for a premium watch retailer's digital storefront and product lines."
   },
   {
-    title: "IPLTech Electric",
+    title: "VoltDrive Motors",
     tag: "COMMERCIAL EV SCALE",
     metric: "+250% Leads",
     subMetric: "Dealership Inquiries",
-    image: "/images/portfolio/IPLTECH.jpg",
-    description: "Designed digital pipeline infrastructure for India's first heavy-duty EV truck manufacturer, scaling market presence."
+    image: "/images/portfolio/VOLTDRIVE.png",
+    description: "Designed digital pipeline infrastructure for a leading EV truck manufacturer, scaling market presence across regions."
   },
   {
-    title: "Derma Miracle",
+    title: "GlowCare Derma",
     tag: "CLINICAL DERMATOLOGY",
     metric: "+180% Growth",
     subMetric: "Patient Consultations",
-    image: "/images/portfolio/DERMAMIRACLE.jpg",
+    image: "/images/portfolio/GLOWCARE.png",
     description: "Engineered local SEO and targeted patient acquisition funnels, driving qualified clinical inquiries."
   },
   {
-    title: "Alevo Dental",
+    title: "BrightSmile Clinics",
     tag: "HEALTH & WELLNESS",
     metric: "3.5x Bookings",
     subMetric: "Appointment Conversion Rate",
-    image: "/images/portfolio/ALEVO-DENTAL.jpg",
+    image: "/images/portfolio/BRIGHTSMILE.png",
     description: "Scaled patient acquisition for multi-clinic systems through conversion rate optimized landing funnels."
   },
   {
-    title: "Health Upwardly Mobile",
+    title: "VitalPath Wellness",
     tag: "PREVENTIVE HEALTHCARE",
     metric: "4.8x Lead Flow",
     subMetric: "Patient Registrations",
-    image: "/images/portfolio/HUM.jpg",
+    image: "/images/portfolio/VITALPATH.png",
     description: "Automated customer acquisition journeys integrated with digital reputation management pipelines."
   },
   {
-    title: "Chimes Aviation",
+    title: "SkyBound Academy",
     tag: "AVIATION TRAINING",
     metric: "+120% Leads",
     subMetric: "Qualified Candidates",
-    image: "/images/portfolio/CHIMES.jpg",
-    description: "Designed digital lead generation pipelines targeting aspiring pilots for Asia's premier flight academy."
+    image: "/images/portfolio/SKYBOUND.png",
+    description: "Designed digital lead generation pipelines targeting aspiring pilots for a premier flight training academy."
   }
 ];
 
@@ -101,7 +101,7 @@ function BeforeAfterSlider({ beforeSrc, afterSrc }) {
         className="after-wrapper"
         style={{ clipPath: `polygon(0 0, ${sliderPos}% 0, ${sliderPos}% 100%, 0 100%)` }}
       >
-        <img src={afterSrc} alt="After Fabulous Media growth campaign" className="slide-image" loading="lazy" />
+        <img src={afterSrc} alt="After Nexora Digital growth campaign" className="slide-image" loading="lazy" />
         <span className="slider-label after">AFTER OPTIMIZATION</span>
       </div>
 

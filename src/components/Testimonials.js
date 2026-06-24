@@ -6,7 +6,7 @@ import { Star, ChevronLeft, ChevronRight, Quote } from "lucide-react";
 const reviews = [
   {
     rating: 5,
-    quote: "Fabulous Media transformed our digital presence completely. Their strategic approach to SEO and content marketing resulted in a 300% increase in organic traffic within just 6 months. Truly a partner in growth.",
+    quote: "Nexora Digital transformed our digital presence completely. Their strategic approach to SEO and content marketing resulted in a 300% increase in organic traffic within just 6 months. Truly a partner in growth.",
     author: "Director",
     title: "Head of Digital Operations",
     company: "TechFlow Solutions",
@@ -22,7 +22,7 @@ const reviews = [
   },
   {
     rating: 5,
-    quote: "We've worked with several agencies, but Fabulous Media stands out for their transparency and results-driven mindset. Their PPC campaigns have given us the highest ROI we've ever seen.",
+    quote: "We've worked with several agencies, but Nexora Digital stands out for their transparency and results-driven mindset. Their PPC campaigns have given us the highest ROI we've ever seen.",
     author: "Founder",
     title: "Managing Director",
     company: "Global Retail Inc.",
@@ -103,12 +103,12 @@ export default function Testimonials() {
 
         {/* Brand partners logos summary */}
         <div className="brands-summary-grid">
-          <div className="brand-logo-item">Tata</div>
-          <div className="brand-logo-item">HCL</div>
-          <div className="brand-logo-item">Asian Paints</div>
-          <div className="brand-logo-item">Apollo</div>
-          <div className="brand-logo-item">Casio</div>
-          <div className="brand-logo-item">Radcliffe</div>
+          <div className="brand-logo-item">Zenith</div>
+          <div className="brand-logo-item">Stratos</div>
+          <div className="brand-logo-item">Prism Colors</div>
+          <div className="brand-logo-item">Vitality</div>
+          <div className="brand-logo-item">Chronex</div>
+          <div className="brand-logo-item">Crestwood</div>
         </div>
 
       </div>

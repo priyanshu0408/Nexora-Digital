@@ -4,7 +4,7 @@ import { ArrowRight, Calendar, Clock } from "lucide-react";
 
 const articles = [
   {
-    image: "/fab-feature-inbound.webp",
+    image: "/article-ai.png",
     category: "AI MARKETING",
     readTime: "5 Min Read",
     date: "June 10, 2026",
@@ -12,7 +12,7 @@ const articles = [
     desc: "How machine learning models and autonomous agent workflows are shifting client acquisitions from vanity traffic to direct pipeline revenue.",
   },
   {
-    image: "/fab-feature-cro.webp",
+    image: "/article-seo.png",
     category: "SEARCH & SEO",
     readTime: "7 Min Read",
     date: "June 04, 2026",
@@ -20,7 +20,7 @@ const articles = [
     desc: "Key semantic optimization strategies and structured search hierarchies that allow scaling brands to rank for high-intent search segments.",
   },
   {
-    image: "/NS-Creative.webp",
+    image: "/article-cro.png",
     category: "OPTIMIZATION",
     readTime: "4 Min Read",
     date: "May 28, 2026",

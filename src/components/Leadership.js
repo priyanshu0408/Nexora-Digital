@@ -50,8 +50,8 @@ export default function Leadership() {
                 }}
               >
                 <img 
-                  src="/Nikhil-Sir-2234251.webp" 
-                  alt="Nikhil Sharma - Founder of Fabulous Media"
+                  src="/founder-portrait.png" 
+                  alt="Arjun Mehta - Founder of Nexora Digital"
                   className="founder-portrait"
                   loading="lazy"
                 />
@@ -65,8 +65,8 @@ export default function Leadership() {
                 }}
               >
                 <img 
-                  src="/NS-Creative.webp" 
-                  alt="Nikhil Sharma Creative Campaign Asset"
+                  src="/founder-creative.png" 
+                  alt="Arjun Mehta Creative Campaign Asset"
                   className="creative-badge"
                   loading="lazy"
                 />
@@ -78,7 +78,7 @@ export default function Leadership() {
           <div className="content-side">
             <span className="lead-tag">FOUNDER SPOTLIGHT</span>
             <h2 className="section-title">
-              Meet The Vision Behind Fabulous Media
+              Meet The Vision Behind Nexora Digital
             </h2>
             
             <div className="quote-box">
@@ -88,7 +88,7 @@ export default function Leadership() {
               </p>
             </div>
 
-            <h3 className="founder-name">Nikhil Sharma</h3>
+            <h3 className="founder-name">Arjun Mehta</h3>
             <span className="founder-title">Founder & Chief Growth Architect</span>
 
             <div className="founder-tabs">
@@ -112,7 +112,7 @@ export default function Leadership() {
                   <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.779-1.75-1.75s.784-1.75 1.75-1.75 1.75.779 1.75 1.75-.784 1.75-1.75 1.75zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
                 </svg>
               </a>
-              <a href="mailto:nikhil@fabulousmedia.in" className="social-link" title="Email Nikhil">
+              <a href="mailto:arjun@nexoradigital.com" className="social-link" title="Email Arjun">
                 <Mail className="h-5 w-5" />
               </a>
             </div>

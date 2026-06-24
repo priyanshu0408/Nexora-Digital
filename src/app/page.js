@@ -1,21 +1,51 @@
 "use client";
 
+import dynamic from "next/dynamic";
 import SmoothScroll from "../components/SmoothScroll";
 import Hero from "../components/Hero";
 import Trust from "../components/Trust";
 import Story from "../components/Story";
 import Services from "../components/Services";
 import Results from "../components/Results";
-import CaseStudies from "../components/CaseStudies";
-import AILab from "../components/AILab";
-import WhyUs from "../components/WhyUs";
-import Awards from "../components/Awards";
-import Leadership from "../components/Leadership";
-import Testimonials from "../components/Testimonials";
-import Insights from "../components/Insights";
-import FAQ from "../components/FAQ";
-import Contact from "../components/Contact";
 import { ArrowRight } from "lucide-react";
+
+// Lazy-load all below-the-fold sections — defers their JS until needed
+const CaseStudies = dynamic(() => import("../components/CaseStudies"), {
+  ssr: false,
+  loading: () => <div className="section-loader" />,
+});
+const AILab = dynamic(() => import("../components/AILab"), {
+  ssr: false,
+  loading: () => <div className="section-loader" />,
+});
+const WhyUs = dynamic(() => import("../components/WhyUs"), {
+  ssr: false,
+  loading: () => <div className="section-loader" />,
+});
+const Awards = dynamic(() => import("../components/Awards"), {
+  ssr: false,
+  loading: () => <div className="section-loader" />,
+});
+const Leadership = dynamic(() => import("../components/Leadership"), {
+  ssr: false,
+  loading: () => <div className="section-loader" />,
+});
+const Testimonials = dynamic(() => import("../components/Testimonials"), {
+  ssr: false,
+  loading: () => <div className="section-loader" />,
+});
+const Insights = dynamic(() => import("../components/Insights"), {
+  ssr: false,
+  loading: () => <div className="section-loader" />,
+});
+const FAQ = dynamic(() => import("../components/FAQ"), {
+  ssr: false,
+  loading: () => <div className="section-loader" />,
+});
+const Contact = dynamic(() => import("../components/Contact"), {
+  ssr: false,
+  loading: () => <div className="section-loader" />,
+});
 
 export default function Home() {
   return (
@@ -27,7 +57,7 @@ export default function Home() {
           <div className="nav-container">
             <div className="nav-logo-wrapper">
               <div className="nav-logo">
-                <img src="/logo.webp" alt="Fabulous Media Logo" />
+                <img src="/logo.png" alt="Nexora Digital Logo" />
               </div>
             </div>
             
@@ -53,6 +83,7 @@ export default function Home() {
 
         {/* Section wrappers mapping IDs for navigation anchor links */}
         <main>
+          {/* Above-the-fold — loaded eagerly */}
           <div id="hero">
             <Hero />
           </div>
@@ -73,6 +104,7 @@ export default function Home() {
             <Results />
           </div>
 
+          {/* Below-the-fold — lazy loaded */}
           <div id="case-studies-section">
             <CaseStudies />
           </div>
@@ -111,95 +143,6 @@ export default function Home() {
         </main>
 
       </div>
-
-      <style jsx global>{`
-        .navbar {
-          position: fixed;
-          top: 20px;
-          left: 50%;
-          transform: translateX(-50%);
-          width: 90%;
-          max-width: 1200px;
-          height: 70px;
-          z-index: 1000;
-          display: flex;
-          align-items: center;
-          padding: 0 30px;
-          border-radius: 100px;
-          background: rgba(5, 5, 5, 0.7);
-          backdrop-filter: blur(15px);
-          -webkit-backdrop-filter: blur(15px);
-          border: 1px solid rgba(255, 255, 255, 0.08);
-        }
-
-        .nav-container {
-          display: flex;
-          justify-content: space-between;
-          align-items: center;
-          width: 100%;
-        }
-
-        .nav-logo-wrapper {
-          flex: 1;
-          display: flex;
-          justify-content: flex-start;
-          align-items: center;
-        }
-
-        .nav-cta-wrapper {
-          flex: 1;
-          display: flex;
-          justify-content: flex-end;
-          align-items: center;
-        }
-
-        .nav-logo {
-          height: 36px;
-          display: flex;
-          align-items: center;
-          border-right: 1px solid rgba(255, 255, 255, 0.15);
-          margin-right: 16px;
-          padding-right: 16px;
-        }
-
-        .nav-logo img {
-          height: 100%;
-          width: auto;
-          object-fit: contain;
-        }
-
-        .nav-links {
-          display: flex;
-          gap: 30px;
-        }
-
-        .nav-links a {
-          font-size: 0.95rem;
-          font-weight: 500;
-          color: var(--metallic-silver);
-          transition: var(--transition-fast);
-        }
-
-        .nav-links a:hover {
-          color: var(--primary-red);
-        }
-
-        .nav-cta {
-          padding: 10px 20px;
-          font-size: 0.85rem;
-          border-radius: 50px;
-        }
-
-        @media (max-width: 900px) {
-          .nav-links {
-            display: none;
-          }
-          .navbar {
-            padding: 0 20px;
-            height: 60px;
-          }
-        }
-      `}</style>
     </SmoothScroll>
   );
 }

@@ -107,25 +107,37 @@ function AnimatedMetric({ value, suffix = "", prefix = "", duration = 1500 }) {
 }
 
 export default function Hero() {
-  const containerRef = useRef(null);
-  const [scrollProgress, setScrollProgress] = useState(0);
+  const robotZoneRef = useRef(null);
   const [activeTag, setActiveTag] = useState(null);
 
   useEffect(() => {
+    let rafId;
+    let ticking = false;
+
     const handleScroll = () => {
-      if (!containerRef.current) return;
-      const scrolled = window.scrollY;
-      const height = window.innerHeight;
-      const progress = Math.min(Math.max(scrolled / height, 0), 1);
-      setScrollProgress(progress);
+      if (ticking) return;
+      ticking = true;
+      rafId = requestAnimationFrame(() => {
+        if (robotZoneRef.current) {
+          const scrolled = window.scrollY;
+          const height = window.innerHeight;
+          const progress = Math.min(Math.max(scrolled / height, 0), 1);
+          robotZoneRef.current.style.opacity = String(1 - progress * 0.6);
+        }
+        ticking = false;
+      });
     };
 
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+      cancelAnimationFrame(rafId);
+    };
   }, []);
 
+
   return (
-    <section ref={containerRef} className="hero-section">
+    <section className="hero-section">
       <div className="hero-grid">
         {/* Left Side Content */}
         <div className="hero-content">
@@ -155,8 +167,8 @@ export default function Hero() {
 
         {/* Right Side — Spline Robot + floating keyword tags */}
         <div
+          ref={robotZoneRef}
           className="hero-robot-zone"
-          style={{ opacity: 1 - scrollProgress * 0.6 }}
         >
           {/* 3D Robot canvas */}
           <div className="hero-scene-container">

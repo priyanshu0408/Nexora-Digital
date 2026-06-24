@@ -24,10 +24,10 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata = {
-  title: "Fabulous Media | Elite Digital Growth & AI Marketing Intelligence",
-  description: "Fabulous Media helps ambitious brands scale and dominate SEO, performance marketing, social media, automation, and AI growth systems across India, UAE, USA, UK, and Canada.",
-  keywords: "digital growth, performance marketing, SEO agency, AI marketing, business automation, Fabulous Media",
-  authors: [{ name: "Fabulous Media" }],
+  title: "Nexora Digital | Elite Digital Growth & AI Marketing Intelligence",
+  description: "Nexora Digital helps ambitious brands scale and dominate SEO, performance marketing, social media, automation, and AI growth systems globally.",
+  keywords: "digital growth, performance marketing, SEO agency, AI marketing, business automation, Nexora Digital",
+  authors: [{ name: "Nexora Digital" }],
 };
 
 export default function RootLayout({ children }) {

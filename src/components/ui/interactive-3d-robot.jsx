@@ -10,7 +10,7 @@ const Spline = lazy(() => import('@splinetool/react-spline'));
  *  - Lazy-loads Spline with a branded spinner fallback
  *  - Completely kills the "Built with Spline" shadow-DOM watermark via
  *    a MutationObserver that injects a <style> into the shadow root
- *  - Overlays the Fabulous Media logo on the robot's cube pedestal,
+ *  - Overlays the Nexora Digital logo on the robot's cube pedestal,
  *    perspective-transformed to match the box face angle
  */
 export function InteractiveRobotSpline({ scene, className }) {
@@ -104,8 +104,8 @@ export function InteractiveRobotSpline({ scene, className }) {
         <div className="spline-logo-stage" aria-hidden="true">
           <div className="spline-logo-surface" />
           <Image
-            src="/logo.webp"
-            alt="Fabulous Media"
+            src="/logo.png"
+            alt="Nexora Digital"
             width={180}
             height={63}
             className="spline-logo-img"

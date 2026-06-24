@@ -75,14 +75,14 @@ export default function Contact() {
                 <Mail className="contact-icon" />
                 <div>
                   <h4>Email Us</h4>
-                  <a href="mailto:growth@fabulousmedia.in">growth@fabulousmedia.in</a>
+                  <a href="mailto:hello@nexoradigital.com">hello@nexoradigital.com</a>
                 </div>
               </div>
               <div className="contact-item">
                 <Phone className="contact-icon" />
                 <div>
                   <h4>Call Us</h4>
-                  <a href="tel:+911244000000">+91 124 400 0000</a>
+                  <a href="tel:+15552345678">+1 (555) 234-5678</a>
                 </div>
               </div>
             </div>
@@ -201,7 +201,7 @@ export default function Contact() {
           <div className="footer-grid">
             
             <div className="footer-col brand-col">
-              <img src="/logo.webp" alt="Fabulous Media Logo" className="footer-logo" />
+              <img src="/logo.png" alt="Nexora Digital Logo" className="footer-logo" />
               <p>Elite digital growth and performance marketing intelligence since 2008.</p>
               <div className="footer-socials">
                 <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="social-icon" title="LinkedIn">
@@ -245,15 +245,15 @@ export default function Contact() {
 
             <div className="footer-col">
               <h4>Contact Info</h4>
-              <p>Gurugram Hub (India)</p>
-              <p>info@fabulousmedia.in</p>
-              <p>+91 124 400 0000</p>
+              <p>San Francisco, CA</p>
+              <p>hello@nexoradigital.com</p>
+              <p>+1 (555) 234-5678</p>
             </div>
 
           </div>
 
           <div className="footer-bottom">
-            <p>&copy; {new Date().getFullYear()} Fabulous Media. All Rights Reserved.</p>
+            <p>&copy; {new Date().getFullYear()} Nexora Digital. All Rights Reserved.</p>
             <div className="footer-policies">
               <a href="#">Privacy Policy</a>
               <a href="#">Terms of Service</a>
@@ -263,7 +263,7 @@ export default function Contact() {
           {/* Giant Brand Watermark */}
           <div ref={brandRef} className="footer-giant-brand-wrap">
             <div className={`footer-giant-brand${brandVisible ? " visible" : ""}`}>
-              Fabulous Media
+              Nexora Digital
             </div>
           </div>
         </footer>

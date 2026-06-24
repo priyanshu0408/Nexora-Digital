@@ -1,49 +1,23 @@
 "use client";
 
+const clientNames = [
+  "Zenith Corp", "Stratos Tech", "Prism Colors", "Vitality Health", "Orion Industries",
+  "Momentum Fit", "Lumière Gems", "PageTurn", "Evergreen Estates", "Crestwood Academy"
+];
+
 export default function Trust() {
-  const row1Logos = [
-    "/images/clients/tata.png",
-    "/images/clients/HCL.png",
-    "/images/clients/ASIANPAINTS.webp",
-    "/images/clients/appolo.png",
-    "/images/clients/MURUGAPPA.webp"
-  ];
+  const row1 = clientNames.slice(0, 5);
+  const row2 = clientNames.slice(5, 10);
+  const row3 = [...clientNames];
 
-  const row2Logos = [
-    "/images/clients/WAKEUPLIFE.webp",
-    "/images/clients/Jewelsify.webp",
-    "/images/clients/bookpal.png",
-    "/images/clients/sethi.png",
-    "/images/clients/radcliffe.webp"
-  ];
-
-  const row3Logos = [
-    "/images/clients/tata.png",
-    "/images/clients/HCL.png",
-    "/images/clients/ASIANPAINTS.webp",
-    "/images/clients/appolo.png",
-    "/images/clients/MURUGAPPA.webp",
-    "/images/clients/WAKEUPLIFE.webp",
-    "/images/clients/Jewelsify.webp",
-    "/images/clients/bookpal.png",
-    "/images/clients/sethi.png",
-    "/images/clients/radcliffe.webp"
-  ];
-
-  const renderMarqueeRow = (logos, direction, speed) => {
-    // Duplicate logos array to make continuous scrolling seamless
-    const doubledLogos = [...logos, ...logos, ...logos];
+  const renderMarqueeRow = (names, direction, speed) => {
+    const tripled = [...names, ...names, ...names];
     return (
       <div className={`marquee-row ${direction}`} style={{ "--speed": speed }}>
         <div className="marquee-content">
-          {doubledLogos.map((logo, idx) => (
+          {tripled.map((name, idx) => (
             <div className="logo-card" key={idx}>
-              <img
-                src={logo}
-                alt="Partner Brand Logo"
-                className="partner-logo"
-                loading="lazy"
-              />
+              <span className="partner-logo-text">{name}</span>
             </div>
           ))}
         </div>
@@ -64,11 +38,28 @@ export default function Trust() {
         <hr className="trust-divider" />
 
         <div className="marquees-container">
-          {renderMarqueeRow(row1Logos, "left", "30s")}
-          {renderMarqueeRow(row2Logos, "right", "40s")}
-          {renderMarqueeRow(row3Logos, "left", "35s")}
+          {renderMarqueeRow(row1, "left", "30s")}
+          {renderMarqueeRow(row2, "right", "40s")}
+          {renderMarqueeRow(row3, "left", "35s")}
         </div>
       </div>
+
+      <style jsx>{`
+        .partner-logo-text {
+          font-size: 0.95rem;
+          font-weight: 600;
+          color: var(--metallic-silver, #999);
+          letter-spacing: 0.5px;
+          text-transform: uppercase;
+          white-space: nowrap;
+          opacity: 0.7;
+          transition: opacity 0.3s ease;
+        }
+        .logo-card:hover .partner-logo-text {
+          opacity: 1;
+          color: var(--primary-red, #F30808);
+        }
+      `}</style>
     </section>
   );
 }

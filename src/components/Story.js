@@ -89,7 +89,7 @@ export default function Story() {
         
         {/* Large Floating Logo watermark */}
         <div ref={logoRef} className="large-floating-logo">
-          <img src="/logo.webp" alt="Fabulous Logo" />
+          <img src="/logo.png" alt="Nexora Logo" />
         </div>
 
         <div className="story-grid">
@@ -113,7 +113,7 @@ export default function Story() {
               <div className="card-year">2008</div>
               <h3 className="card-headline">Founded with a single mission</h3>
               <p className="card-text">
-                Fabulous Media began in 2008 with a simple, disruptive objective: helping businesses achieve real, measurable growth through performance digital marketing.
+                Nexora Digital began in 2008 with a simple, disruptive objective: helping businesses achieve real, measurable growth through performance digital marketing.
               </p>
               <div className="card-glow red"></div>
             </div>
@@ -139,7 +139,7 @@ export default function Story() {
               <div className="card-year">TODAY</div>
               <h3 className="card-headline">Global Growth Engine</h3>
               <p className="card-text">
-                Today, Fabulous Media stands as one of India's most trusted growth and intelligence agencies, driving scaling pipelines for brands across 35+ countries.
+                Today, Nexora Digital stands as one of the most trusted growth and intelligence agencies, driving scaling pipelines for brands across 35+ countries.
               </p>
               <div className="card-glow red"></div>
             </div>

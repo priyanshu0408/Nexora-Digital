@@ -421,6 +421,19 @@ const hudData = [
 
 export default function AILab() {
   const [activeFeature, setActiveFeature] = useState(0);
+  const canvasWrapRef = useRef(null);
+  const [isVisible, setIsVisible] = useState(false);
+
+  useEffect(() => {
+    const el = canvasWrapRef.current;
+    if (!el) return;
+    const observer = new IntersectionObserver(
+      ([entry]) => setIsVisible(entry.isIntersecting),
+      { threshold: 0.1 }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <section className="ai-lab-section">
@@ -435,7 +448,7 @@ export default function AILab() {
               The Future Of Marketing Is Already Here
             </h2>
             <p className="section-intro">
-              Fabulous Media integrates cutting-edge machine learning and predictive workflows directly into performance campaigns.
+              Nexora Digital integrates cutting-edge machine learning and predictive workflows directly into performance campaigns.
             </p>
 
             <div className="ai-features-list">
@@ -463,12 +476,17 @@ export default function AILab() {
           </div>
 
           <div className="ai-visualizer-side">
-            <div className="visualizer-container">
-              <Canvas camera={{ position: [0, 0, 5], fov: 60 }}>
-                <ambientLight intensity={0.8} />
-                <directionalLight position={[2, 2, 5]} intensity={1} />
-                <MarketingVisualizer activeFeature={activeFeature} />
-              </Canvas>
+            <div className="visualizer-container" ref={canvasWrapRef}>
+              {isVisible && (
+                <Canvas
+                  camera={{ position: [0, 0, 5], fov: 60 }}
+                  frameloop="demand"
+                >
+                  <ambientLight intensity={0.8} />
+                  <directionalLight position={[2, 2, 5]} intensity={1} />
+                  <MarketingVisualizer activeFeature={activeFeature} />
+                </Canvas>
+              )}
               
               <div className="hud-overlay">
                 <div className="hud-metric">
